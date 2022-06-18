@@ -1,5 +1,5 @@
 # Credits
-Help: [Codecademy](https://www.codecademy.com), [Stack Overflow](https://www.stackoverflow.com), [GeeksForGeeks](geeksforgeeks.org)
+Help: [Codecademy](https://www.codecademy.com), [Stack Overflow](https://www.stackoverflow.com), [GeeksForGeeks](https://geeksforgeeks.org)
 
 Formulas: [Antipode Map](antipodesmap.com)
 
